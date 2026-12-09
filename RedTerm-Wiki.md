@@ -1,5 +1,3 @@
-RedTerm Wiki
-
 Welcome to the official documentation for RedTerm, an Android terminal emulator and SSH client that lets you run Linux distributions on your Android device without root access.
 
 RedTerm combines a terminal environment, Linux distributions, SSH connectivity, file management, and additional productivity tools in one Android application.
